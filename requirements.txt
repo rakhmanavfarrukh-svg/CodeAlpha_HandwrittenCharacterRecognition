@@ -1,0 +1,6 @@
+tensorflow>=2.18
+pillow
+pandas>=2.2
+numpy
+scikit-learn>=1.7
+matplotlib
