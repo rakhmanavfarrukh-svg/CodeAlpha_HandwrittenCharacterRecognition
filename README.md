@@ -23,6 +23,14 @@ Most mistakes come from letters that look alike when handwritten: I and L (364 m
 
 Training accuracy is lower than validation accuracy because augmentation and dropout make the task harder during training only.
 
+## Watch it learn
+
+![CNN training](results/training.gif)
+
+The network's guesses for 12 test letters during the first two epochs. It starts at random, spends a while calling everything the same letter, then reaches 89% validation accuracy by step 877.
+
+The early dip is probably caused by batch normalisation: at test time it uses running averages, which are still unreliable in the first few hundred steps. This is a separate recorded run of the same network; the full 7 epochs give the 92.2% above. [MP4 version](results/training.mp4). Made by `visualize_training.py`.
+
 ## How it works
 
 1. **Data**: 124,800 training images, 28x28 grayscale. 10% are held out for validation.
